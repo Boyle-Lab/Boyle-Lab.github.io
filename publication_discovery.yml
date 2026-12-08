@@ -14,8 +14,6 @@ ignored_records:
     reason: "Unmatched biorxiv paper"
   - pmid: "42539040"
     reason: "repeat of existing paper on a different preprint server"
-  - pmid: "43136663"
-    reason: "abstract publication"
 
 pubmed:
   enabled: true
@@ -29,6 +27,7 @@ pubmed:
     - Editorial
     - Comment
     - News
+    - Abstract
 
 biorxiv:
   enabled: true
